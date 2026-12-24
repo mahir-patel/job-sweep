@@ -1,20 +1,20 @@
-# Current matches (300)
+# Current matches (299)
 
-Updated 2026-12-24 09:07 UTC
+Updated 2026-12-24 16:43 UTC
 
 | Company | Role | Location | Posted | Note | Apply |
 |---|---|---|---|---|---|
-| Kepler Communications | Guidance, Navigation and Control Software Intern | Toronto, ON, Canada | posted 9 h ago |  | [link](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) |
-| Connor, Clark & Lunn Financial Group | Investment Data Architecture Intern | Vancouver, BC, Canada | posted 12 h ago |  | [link](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) |
-| Amii | Machine Learning Resident  (term unclear) | Calgary, AB, Canada | posted 13 h ago |  | [link](https://amii.bamboohr.com/careers/263/) |
-| Chubb | Summer Intern - Analytics | Markham, ON, Canada | posted 33 h ago |  | [link](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) |
-| BDO Canada | Technical Consulting Co-op Intern - Multiple Teams | Toronto, ON, Canada, Calgary, AB, Canada | posted 33 h ago |  | [link](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) |
-| Analog Devices | AI and Agentic Engineering Intern  (term unclear) | Canada | posted 33 h ago |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126) |
-| Encepta | Data Architecture Co-op | Burnaby, BC, Canada | posted 34 h ago |  | [link](https://encepta.bamboohr.com/careers/190/) |
+| Kepler Communications | Guidance, Navigation and Control Software Intern | Toronto, ON, Canada | posted 17 h ago |  | [link](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply) |
+| Connor, Clark & Lunn Financial Group | Investment Data Architecture Intern | Vancouver, BC, Canada | posted 19 h ago |  | [link](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) |
+| Amii | Machine Learning Resident  (term unclear) | Calgary, AB, Canada | posted 21 h ago |  | [link](https://amii.bamboohr.com/careers/263/) |
+| Chubb | Summer Intern - Analytics | Markham, ON, Canada | posted 1 d ago |  | [link](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746) |
+| BDO Canada | Technical Consulting Co-op Intern - Multiple Teams | Toronto, ON, Canada, Calgary, AB, Canada | posted 1 d ago |  | [link](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) |
+| Analog Devices | AI and Agentic Engineering Intern  (term unclear) | Canada | posted 1 d ago |  | [link](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126) |
+| Encepta | Data Architecture Co-op | Burnaby, BC, Canada | posted 1 d ago |  | [link](https://encepta.bamboohr.com/careers/190/) |
 | GVF Group | Junior AgInt Specialist Intern  (term unclear) | Cambridge, ON, Canada | posted 1 d ago |  | [link](https://gvf.bamboohr.com/careers/251/) |
 | Huawei | Researcher, Digital Agents Intern  (term unclear) | Montreal, QC, Canada, Markham, ON, Canada | posted 1 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1) |
 | Rally Assets | Impact Analyst Intern - Two positions available | Toronto, ON, Canada | posted 1 d ago |  | [link](https://rallyassets.bamboohr.com/careers/77/) |
-| Techo-Bloc | Data Management Intern - Operations | Saint-Hubert, Longueuil, QC, Canada | posted 1 d ago |  | [link](https://jobs.smartrecruiters.com/techo-bloc/744000168564360) |
+| Techo-Bloc | Data Management Intern - Operations | Saint-Hubert, Longueuil, QC, Canada | posted 2 d ago |  | [link](https://jobs.smartrecruiters.com/techo-bloc/744000168564360) |
 | Royal Bank of Canada | Financial Crimes Reporting Intern | Toronto, ON, Canada | posted 2 d ago |  | [link](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1) |
 | Royal Bank of Canada | Data Analyst Co-op - AI Analytics, Automation | Toronto, ON, Canada | posted 2 d ago |  | [link](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) |
 | Sun Life | Data Analyst Intern | Montreal, QC, Canada, Toronto, ON, Canada | posted 2 d ago |  | [link](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313) |
@@ -32,8 +32,8 @@ Updated 2026-12-24 09:07 UTC
 | Mirego | Software Developer Intern | Montreal, QC, Canada, Québec City, QC, Canada | posted 5 d ago |  | [link](https://jobs.lever.co/mirego/a23beae1-116c-4cd0-8282-2986ca069ebf/apply) |
 | Eaton | Software Engineering Intern - Research & Development Engineering | Burlington, ON, Canada | posted 5 d ago |  | [link](https://eaton.eightfold.ai/careers/job/687240420337) |
 | Royal Bank of Canada | Wealth Management Summer Data Analyst Intern | Richmond Hill, ON, Canada | posted 6 d ago |  | [link](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) |
-| Clarius Mobile Health | Software Development Co-op  (term unclear) | Vancouver, BC, Canada | posted 6 d ago |  | [link](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) |
-| Q-Block Computing | Embedded Systems Developer Intern  (term unclear) | Ottawa, ON, Canada | posted 6 d ago |  | [link](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) |
+| Clarius Mobile Health | Software Development Co-op  (term unclear) | Vancouver, BC, Canada | posted 7 d ago |  | [link](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) |
+| Q-Block Computing | Embedded Systems Developer Intern  (term unclear) | Ottawa, ON, Canada | posted 7 d ago |  | [link](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply) |
 | HUB | Student Programmer Analyst Intern  (term unclear) | Edmonton, AB, Canada | posted 7 d ago |  | [link](https://hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Edmonton-AB/Student-Programmer-Analyst_R0040105) |
 | Royal Bank of Canada | AI & Data Scientist Intern | Toronto, ON, Canada | posted 7 d ago |  | [link](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) |
 | Superhuman | Machine Learning Research Intern  (term unclear) | Toronto, ON, Canada | posted 8 d ago |  | [link](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true) |
@@ -49,7 +49,7 @@ Updated 2026-12-24 09:07 UTC
 | Royal Bank of Canada | Capital Markets Co-op - QTS, Software Developer | Bedford, NS, Canada | posted 8 d ago |  | [link](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1) |
 | Amii | Machine Learning Resident  (term unclear) | Edmonton, AB, Canada | posted 8 d ago |  | [link](https://amii.bamboohr.com/careers/258/) |
 | Scotiabank | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern | Toronto, ON, Canada | posted 8 d ago |  | [link](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors) |
-| Canadian Strategic Missions | Engineering Intern  (term unclear) | Waterloo, ON, Canada | posted 8 d ago |  | [link](https://csmc.bamboohr.com/careers/66/) |
+| Canadian Strategic Missions | Engineering Intern  (term unclear) | Waterloo, ON, Canada | posted 9 d ago |  | [link](https://csmc.bamboohr.com/careers/66/) |
 | Celestica | Engineering Data Analytics Intern | Toronto, ON, Canada | posted 9 d ago |  | [link](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors) |
 | Celestica | Student Intern - Analytics Centre of Excellence | Toronto, ON, Canada | posted 9 d ago |  | [link](https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors) |
 | Mackenzie Investments | Investment Management Intern - AI Fixed Income | Montreal, QC, Canada | posted 9 d ago |  | [link](https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false) |
@@ -61,7 +61,7 @@ Updated 2026-12-24 09:07 UTC
 | Scotiabank | Wealth Management Data Analytics Internship/Co-op | Toronto, ON, Canada | posted 9 d ago |  | [link](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors) |
 | Scotiabank | Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE | Toronto, ON, Canada | posted 9 d ago |  | [link](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) |
 | Orennia | Analytics Intern  (term unclear) | Calgary, AB, Canada | posted 9 d ago |  | [link](https://boards.greenhouse.io/orennia/jobs/5510007008) |
-| City of Woodstock | GIS Co-op | Woodstock, ON, Canada | posted 9 d ago |  | [link](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) |
+| City of Woodstock | GIS Co-op | Woodstock, ON, Canada | posted 10 d ago |  | [link](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) |
 | Royal Bank of Canada | Developer Co-op - Software Developer | Toronto, ON, Canada | posted 10 d ago |  | [link](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-1) |
 | Royal Bank of Canada | Capital Markets Co-op - QTS - Software Developer | Toronto, ON, Canada | posted 10 d ago |  | [link](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035) |
 | Royal Bank of Canada | Quantitative Technology Services Co-op - Software Developer | Montreal, QC, Canada | posted 10 d ago |  | [link](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042) |
@@ -101,11 +101,11 @@ Updated 2026-12-24 09:07 UTC
 | Royal Bank of Canada | Technology & Operations Intern - Data Specialists | Toronto, ON, Canada, Halifax Regional Municipality, NS, Canada | posted 10 d ago |  | [link](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-3) |
 | Royal Bank of Canada | Data Analyst Student Intern - Commercial Banking | Toronto, ON, Canada | posted 10 d ago |  | [link](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011-1) |
 | Royal Bank of Canada | AI Engineer Intern - HR | Toronto, ON, Canada | posted 10 d ago |  | [link](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607-1) |
-| Alayacare | Fullstack Developer Intern | Montreal, QC, Canada | posted 12 d ago |  | [link](https://alayacare.com/open-positions?gh_jid=8982651002) |
-| Huawei | Engineer Intern - ML Infrastructure  (term unclear) | Waterloo, ON, Canada | posted 12 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) |
-| Huawei | Engineer Intern - Inference Runtime  (term unclear) | Waterloo, ON, Canada | posted 12 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime) |
-| Huawei | Engineer Intern - AI Evaluation  (term unclear) | Waterloo, ON, Canada | posted 12 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) |
-| Huawei | Engineer Intern - GPU Performance  (term unclear) | Waterloo, ON, Canada | posted 12 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance) |
+| Alayacare | Fullstack Developer Intern | Montreal, QC, Canada | posted 13 d ago |  | [link](https://alayacare.com/open-positions?gh_jid=8982651002) |
+| Huawei | Engineer Intern - ML Infrastructure  (term unclear) | Waterloo, ON, Canada | posted 13 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure) |
+| Huawei | Engineer Intern - Inference Runtime  (term unclear) | Waterloo, ON, Canada | posted 13 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime) |
+| Huawei | Engineer Intern - AI Evaluation  (term unclear) | Waterloo, ON, Canada | posted 13 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation) |
+| Huawei | Engineer Intern - GPU Performance  (term unclear) | Waterloo, ON, Canada | posted 13 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance) |
 | Elk Valley Resources | Business Administration Co-op - Maintenance Excellence | Sparwood, BC, Canada | posted 13 d ago |  | [link](https://jobs.lever.co/evr/8abe681c-83b1-4652-a2fe-b2a7c0c9d0b6/apply) |
 | Asana | Software Engineer Intern | Vancouver, BC, Canada | posted 13 d ago |  | [link](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) |
 | Standard Aero | Data Analyst Intern | Winnipeg, MB, Canada | posted 14 d ago |  | [link](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361) |
@@ -121,13 +121,13 @@ Updated 2026-12-24 09:07 UTC
 | NVIDIA | Research Intern - AI Agent Evaluation and Generation | Canada | posted 14 d ago |  | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956) |
 | World Mechanics | Fellow  (term unclear) | Montreal, QC, Canada | posted 15 d ago |  | [link](https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true) |
 | NVIDIA | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada | posted 16 d ago |  | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) |
-| Huawei | Researcher Intern - Embodied AI  (term unclear) | Montreal, QC, Canada | posted 16 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4) |
+| Huawei | Researcher Intern - Embodied AI  (term unclear) | Montreal, QC, Canada | posted 17 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-4) |
 | Saputo | Business Intelligence Analyst Intern - Finance & HR Solutions  (term unclear) | Montreal, QC, Canada | posted 17 d ago |  | [link](https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Montral-QC/Intern--Business-Intelligence-Analyst-Finance---HR-Solutions_JR68380) |
 | Royal Bank of Canada | Data Team Co-op | Vancouver, BC, Canada | posted 17 d ago |  | [link](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--Summer-Data-Team-Co-Op--4-months-_R-0000194267) |
 | Proofpoint | Software Engineer Intern | Toronto, ON, Canada | posted 17 d ago |  | [link](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093) |
 | Huawei | Engineer Intern - Research  (term unclear) | Markham, ON, Canada | posted 19 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-engineer-research) |
 | NVIDIA | Agentic AI Engineer Intern - Summer 2027 | Canada | posted 20 d ago |  | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524) |
-| Huawei | Researcher Intern - Physical AI  (term unclear) | Montreal, QC, Canada | posted 20 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1) |
+| Huawei | Researcher Intern - Physical AI  (term unclear) | Montreal, QC, Canada | posted 21 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai-1) |
 | Give and Go | Data Analyst Intern  (term unclear) | Etobicoke, ON, Canada | posted 21 d ago |  | [link](https://jobs.dayforcehcm.com/en-US/gnghcm/CANDIDATEPORTAL/jobs/6745) |
 | Qualcomm | AI/ML Research Intern - Autonomous Agents | Markham, ON, Canada | posted 21 d ago |  | [link](https://qualcomm.eightfold.ai/careers/job/446722470696) |
 | Analysis Group | Senior Data Science Intern  (term unclear) | Montreal, QC, Canada | posted 21 d ago |  | [link](https://datasciencecareers-analysisgroup.icims.com/jobs/3290/job?mobile=true&needsRedirect=false) |
@@ -165,12 +165,12 @@ Updated 2026-12-24 09:07 UTC
 | Bank of Montreal | Agile Center of Excellence Co-op Intern - 4 Months | Toronto, ON, Canada | posted 27 d ago |  | [link](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3) |
 | NVIDIA | Product Management MBA Intern - GenAI Data Strategy | Canada | posted 29 d ago |  | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) |
 | NVIDIA | AI and Quant Devtech Engineering Intern | Canada | posted 29 d ago |  | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517) |
-| KPMG | Junior Risk Analyst Intern  (term unclear) | Toronto, ON, Canada, Victoria, BC, Canada | posted 29 d ago |  | [link](https://careers.kpmg.ca/jobs/38148?icims=1&lang=en-us) |
+| KPMG | Junior Risk Analyst Intern  (term unclear) | Toronto, ON, Canada, Victoria, BC, Canada | posted 30 d ago |  | [link](https://careers.kpmg.ca/jobs/38148?icims=1&lang=en-us) |
 | SOTI | Software Developer Intern  (term unclear) | Mississauga, ON, Canada | posted 30 d ago |  | [link](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10735) |
 | Pason Systems | Software Developer Intern - Datahub | Calgary, AB, Canada | posted 33 d ago |  | [link](https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8) |
 | HME | Development Intern  (term unclear) | St-Bruno-de-Montarville, QC, Canada | posted 33 d ago |  | [link](https://hmeukg.rec.pro.ukg.net/HME1500HMEN/JobBoard/616b8ff0-9933-405d-9892-26f121d3a657/OpportunityDetail?opportunityId=85e04b3e-3362-406f-8d3e-b46fe7b5590f) |
 | John Deere | Data Analytics Student Intern - Data and Analytics  (term unclear) | Waterloo, IA | posted 33 d ago |  | [link](https://johndeere.eightfold.ai/careers/job/137484575742) |
-| Huawei | Researcher Intern - Mathematical Foundations of Differentiable World Models  (term unclear) | Ottawa, ON, Canada | posted 33 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-mathematical-foundations-of-differentiable-world-models) |
+| Huawei | Researcher Intern - Mathematical Foundations of Differentiable World Models  (term unclear) | Ottawa, ON, Canada | posted 34 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-mathematical-foundations-of-differentiable-world-models) |
 | Honeywell Aerospace | Artificial Intelligence Engineer Intern  (term unclear) | Kanata, Ottawa, ON, Canada | posted 34 d ago |  | [link](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878) |
 | Honeywell Aerospace | Embedded Engineer Intern  (term unclear) | Kanata, Ottawa, ON, Canada | posted 34 d ago |  | [link](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127880) |
 | Honeywell Aerospace | Electrical Engineer Intern  (term unclear) | Kanata, Ottawa, ON, Canada | posted 34 d ago |  | [link](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127344) |
@@ -200,13 +200,13 @@ Updated 2026-12-24 09:07 UTC
 | SOTI | Software Developer Intern | Mississauga, ON, Canada | posted 49 d ago |  | [link](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650) |
 | NVIDIA | Deep Learning Scientist Intern - LLM, Multimodal and Agentic AI | Canada | posted 50 d ago |  | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548) |
 | Xanadu | Photonics Test Engineer Intern  (term unclear) | Toronto, ON, Canada | posted 50 d ago |  | [link](https://xanadu.careers.hibob.com/jobs/fa179125-845b-4a10-a648-75c1cc20bda4) |
-| Huawei | Researcher Computer Vision Intern  (term unclear) | Markham, ON, Canada | posted 50 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-computer-vision-3) |
+| Huawei | Researcher Computer Vision Intern  (term unclear) | Markham, ON, Canada | posted 51 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-computer-vision-3) |
 | Qualcomm | SoC Engineering Intern | Markham, ON, Canada | posted 51 d ago |  | [link](https://qualcomm.eightfold.ai/careers/job/446721914045) |
 | Qualcomm | Deep Learning Research Intern | Markham, ON, Canada | posted 51 d ago |  | [link](https://qualcomm.eightfold.ai/careers/job/446721913898) |
 | NVIDIA | Math Libraries Intern | Canada | posted 52 d ago |  | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449) |
-| Stripe | Machine Learning Engineer Intern | Toronto, ON, Canada | posted 54 d ago |  | [link](https://stripe.com/jobs/search?gh_jid=8333122) |
+| Stripe | Machine Learning Engineer Intern | Toronto, ON, Canada | posted 55 d ago |  | [link](https://stripe.com/jobs/search?gh_jid=8333122) |
 | Qualcomm | Deep Learning Research Intern - Embodied AI - Interim Engineering Intern - Systems | Markham, ON, Canada | posted 55 d ago |  | [link](https://qualcomm.eightfold.ai/careers/job/446721858024) |
-| Huawei | Intern Researcher - AI Agents  (term unclear) | Montreal, QC, Canada | posted 55 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-ai-agents-1) |
+| Huawei | Intern Researcher - AI Agents  (term unclear) | Montreal, QC, Canada | posted 56 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-ai-agents-1) |
 | SOTI | Software Developer Intern | Mississauga, ON, Canada | posted 56 d ago |  | [link](https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10611) |
 | Ryan | Software Engineer Intern | North York, ON, Canada | posted 56 d ago |  | [link](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1) |
 | Uber | Software Engineer Intern  (term unclear) | Toronto, ON, Canada | posted 57 d ago |  | [link](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304178) |
@@ -227,7 +227,7 @@ Updated 2026-12-24 09:07 UTC
 | NVIDIA | Product Management MBA Intern - Gaming, Content Creation, And PC AI | Canada | posted 64 d ago |  | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962) |
 | Hewlett Packard Enterprise | Software Development Intern - AI-Assisted Development | Saint-Laurent, Montreal, QC, Canada | posted 64 d ago |  | [link](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294-1) |
 | Hewlett Packard Enterprise | Software Development Intern - AI-Assisted Development | Saint-Laurent, Montreal, QC, Canada | posted 64 d ago |  | [link](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294) |
-| Steel | Software Engineer Intern | Toronto, ON, Canada | posted 64 d ago |  | [link](https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c/application?embed=true) |
+| Steel | Software Engineer Intern | Toronto, ON, Canada | posted 65 d ago |  | [link](https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c/application?embed=true) |
 | Eclipse Automation | Electrical Engineering Hardware Design Co-op  (term unclear) | Cambridge, ON, Canada | posted 65 d ago |  | [link](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4248) |
 | Eclipse Automation | Software Developer Co-op  (term unclear) | Cambridge, ON, Canada | posted 65 d ago |  | [link](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4225) |
 | Eclipse Automation | Automation Service Solutions Co-op  (term unclear) | Cambridge, ON, Canada | posted 65 d ago |  | [link](https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4220) |
@@ -239,14 +239,14 @@ Updated 2026-12-24 09:07 UTC
 | Capital de Recherche Tower | Machine Learning Intern  (term unclear) | Montreal, QC, Canada | posted 69 d ago |  | [link](https://www.tower-research.ca/postes-vacants/?gh_jid=8286965) |
 | Microsoft | Research Intern - Machine Learning  (term unclear) | Montreal, QC, Canada | posted 70 d ago |  | [link](https://apply.careers.microsoft.com/careers/job/1970393557040927) |
 | Tenstorrent | Systems Intern - Multiple Teams  (term unclear) | Toronto, ON, Canada, Vancouver, BC, Canada | posted 71 d ago |  | [link](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007) |
-| Huawei | Researcher Applied 3D AIGC Intern  (term unclear) | Markham, ON, Canada | posted 71 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-applied-3d-aigc) |
-| Huawei | Audio Researcher Intern - Speech & Acoustic AI  (term unclear) | Markham, ON, Canada | posted 71 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-audio-speech-acoustic-ai) |
+| Huawei | Researcher Applied 3D AIGC Intern  (term unclear) | Markham, ON, Canada | posted 72 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-applied-3d-aigc) |
+| Huawei | Audio Researcher Intern - Speech & Acoustic AI  (term unclear) | Markham, ON, Canada | posted 72 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-audio-speech-acoustic-ai) |
 | Astera Labs | Analog/Mixed-Signal IC Design Engineer Intern  (term unclear) | Toronto, ON, Canada | posted 72 d ago |  | [link](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739756005) |
 | Databricks | Software Engineer Intern | Vancouver, BC, Canada | posted 72 d ago |  | [link](https://boards.greenhouse.io/embed/job_app?token=6865687002) |
 | Aptiv | Cloud Engineer Intern  (term unclear) | Kanata, Ottawa, ON, Canada | posted 73 d ago |  | [link](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704380) |
 | Aptiv | Cloud Software Engineer Intern  (term unclear) | Kanata, Ottawa, ON, Canada | posted 73 d ago |  | [link](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Software-Engineer-Intern_J000704375) |
-| Tenstorrent | AI Software Intern  (term unclear) | Toronto, ON, Canada | posted 76 d ago |  | [link](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007) |
-| Tenstorrent | Hardware Intern - AI HW & System on a Chip  (term unclear) | Toronto, ON, Canada, Ottawa, ON, Canada | posted 78 d ago |  | [link](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256568007) |
+| Tenstorrent | AI Software Intern  (term unclear) | Toronto, ON, Canada | posted 77 d ago |  | [link](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007) |
+| Tenstorrent | Hardware Intern - AI HW & System on a Chip  (term unclear) | Toronto, ON, Canada, Ottawa, ON, Canada | posted 79 d ago |  | [link](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256568007) |
 | Astera Labs | Physical Design Engineer Intern  (term unclear) | Toronto, ON, Canada | posted 79 d ago |  | [link](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731401005) |
 | Astera Labs | System Validation Engineer Intern  (term unclear) | Vancouver, BC, Canada | posted 79 d ago |  | [link](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4729021005) |
 | Astera Labs | Design-for-Test Engineer Intern  (term unclear) | Toronto, ON, Canada | posted 79 d ago |  | [link](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728387005) |
@@ -276,10 +276,10 @@ Updated 2026-12-24 09:07 UTC
 | Lyft | Software Engineer Intern - Fullstack | Toronto, ON, Canada | posted 103 d ago |  | [link](https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002) |
 | Lyft | Data Science Intern - Algorithms | Toronto, ON, Canada | posted 103 d ago |  | [link](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) |
 | Lyft | UX Research Intern (Summer 2027) | Toronto, Canada | posted 103 d ago |  | [link](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) |
-| Huawei | Researcher Co-op - Agentic AI  (term unclear) | Markham, ON, Canada | posted 118 d ago |  | [link](https://huaweicanada.recruitee.com/o/co-op-researcher-agentic-ai) |
+| Huawei | Researcher Co-op - Agentic AI  (term unclear) | Markham, ON, Canada | posted 119 d ago |  | [link](https://huaweicanada.recruitee.com/o/co-op-researcher-agentic-ai) |
 | Elk Valley Resources | Geographic Information Systems Co-op | Calgary, AB, Canada | posted 119 d ago |  | [link](https://jobs.lever.co/evr/5e458beb-48ae-4035-b9d2-684047241896/apply) |
 | CCLIM - Quantitative Equity | Quantitative Equity Analyst Intern  (term unclear) | Vancouver, BC, Canada | posted 119 d ago |  | [link](https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4383968009) |
-| Google | Software Developer Intern | Montreal, QC, Canada, Toronto, ON, Canada | posted 121 d ago |  | [link](https://www.google.com/about/careers/applications/jobs/results/112518690523488966) |
+| Google | Software Developer Intern | Montreal, QC, Canada, Toronto, ON, Canada | posted 122 d ago |  | [link](https://www.google.com/about/careers/applications/jobs/results/112518690523488966) |
 | Huawei | Researcher Co-op - Machine Learning - Speech & Audio AI  (term unclear) | Markham, ON, Canada | posted 124 d ago |  | [link](https://huaweicanada.recruitee.com/o/co-op-researcher-machine-learning-speech-audio-ai) |
 | Huawei | Researcher Co-op - Video Generation & 3D Computer Vision  (term unclear) | Markham, ON, Canada | posted 124 d ago |  | [link](https://huaweicanada.recruitee.com/o/co-op-researcher-video-generation-3d-computer-vision) |
 | Huawei | Researcher Co-op - LLM - Computer Vision  (term unclear) | Markham, ON, Canada | posted 124 d ago |  | [link](https://huaweicanada.recruitee.com/o/co-op-researcher-llms-computer-vision) |
@@ -289,18 +289,17 @@ Updated 2026-12-24 09:07 UTC
 | NVIDIA | Software Engineering Intern | Canada | posted 127 d ago |  | [link](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) |
 | Epic Games | Machine Learning Intern | Canada | posted 138 d ago |  | [link](https://epicgames.com/careers/jobs/6138134004?gh_jid=6138134004) |
 | Epic Games | Machine Learning Intern - Special Projects - Epic Research Group | Montreal, QC, Canada | posted 138 d ago |  | [link](https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004) |
-| Huawei | Engineer Distributed Agent System Co-op  (term unclear) | Markham, ON, Canada | posted 163 d ago |  | [link](https://huaweicanada.recruitee.com/o/co-op-engineer-distributed-agent-system-1) |
+| Huawei | Engineer Distributed Agent System Co-op  (term unclear) | Markham, ON, Canada | posted 164 d ago |  | [link](https://huaweicanada.recruitee.com/o/co-op-engineer-distributed-agent-system-1) |
 | Huawei | Embodied AI Researcher Intern - Embodied AI  (term unclear) | Markham, ON, Canada | posted 183 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-embodied-ai-1) |
 | Huawei | Engineer Intern - AI  (term unclear) | Vancouver, BC, Canada | posted 184 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-engineer-ai) |
 | Huawei | Software Engineer Co-op - AI Software Engineering  (term unclear) | Markham, ON, Canada | posted 189 d ago |  | [link](https://huaweicanada.recruitee.com/o/co-op-engineer-ai-software-engineering) |
 | Huawei | Researcher Intern - AI/ML Technology Insight and Planning  (term unclear) | Vancouver, BC, Canada | posted 191 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-aiml-technology-insight-and-planning) |
 | Huawei | Engineer Intern - RL Post-Training for LLMs  (term unclear) | Vancouver, BC, Canada | posted 198 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-engineer-rl-post-training-for-llms) |
-| Huawei | Intern Engineer - Game Engine System  (term unclear) | Edmonton, AB, Canada | posted 203 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-engineer-game-engine-system) |
+| Huawei | Intern Engineer - Game Engine System  (term unclear) | Edmonton, AB, Canada | posted 204 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-engineer-game-engine-system) |
 | Spaceium | Electrical Engineer Intern  (term unclear) | Ottawa, ON, Canada | posted 212 d ago |  | [link](https://job-boards.greenhouse.io/spaceium/jobs/4258525009) |
-| Brookfield | Artificial Intelligence Intern - Renewable Power & Transition  (term unclear) | Toronto, ON, Canada | posted 221 d ago |  | [link](https://brookfield.wd5.myworkdayjobs.com/brookfieldprivate/job/New-York-New-York/Artificial-Intelligence-Intern--Renewable-Power---Transition_R2048741) |
+| Brookfield | Artificial Intelligence Intern - Renewable Power & Transition  (term unclear) | Toronto, ON, Canada | posted 222 d ago |  | [link](https://brookfield.wd5.myworkdayjobs.com/brookfieldprivate/job/New-York-New-York/Artificial-Intelligence-Intern--Renewable-Power---Transition_R2048741) |
 | Corpay | Software Developer Co-op  (term unclear) | Vancouver, BC, Canada | posted 222 d ago |  | [link](https://corpay.wd103.myworkdayjobs.com/en-US/ext_001/job/Vancouver---Parking/Software-Developer--Co-op-_R05866) |
 | Huawei | Engineer-Mobile AI Co-op  (term unclear) | Markham, ON, Canada | posted 229 d ago |  | [link](https://huaweicanada.recruitee.com/o/co-op-engineer-mobile-ai) |
 | Huawei | Physical AI Researcher Intern  (term unclear) | Markham, ON, Canada | posted 229 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-physical-ai) |
 | Huawei | LLM Researcher Intern - Agentic AI - RL  (term unclear) | Markham, ON, Canada | posted 229 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-llms-agentic-ai-and-rl) |
-| Huawei | Intern Researcher - AI Foundation Model Training  (term unclear) | Markham, ON, Canada | posted 239 d ago |  | [link](https://huaweicanada.recruitee.com/o/intern-researcher-ai-foundation-model-training) |
-| Databricks | Software Engineering Intern (2027) | Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada | posted 1237 d ago |  | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
+| Databricks | Software Engineering Intern (2027) | Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada | posted 1238 d ago |  | [link](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
